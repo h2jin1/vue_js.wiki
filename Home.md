@@ -62,3 +62,23 @@
 
 > DAY 2 _2019/06/25  
 
+* v-on
+하위 컴포넌트에서 이벤트가 발생하면 상위 컴포넌트의 상태 변수가 리스닝 하고 있다가 상태 변수를 변경함.
+→ 이것도 좀 불편해서  vuex 가 나옴.
+
+* component 
+Tip> sca =>Scaffold 선택하면 자동으로 vue 기본 태그 생성
+<template>, <script>, <style> 세 가지를 합쳐서  component 라고 부른다.
+
+* remix
+로컬 스토리지, 세션 스토리지
+개발자 도구에서 Application 탭에 LocalStorage에 저장됨.
+
+* javascript : slice / splice 차이점  
+배열의 원본에 영향을 안주고 자르는 것이 slice, 자른 뒤에 원본에서도 삭제하는 것이 splice
+
++ [js bin(2day)]<https://jsbin.com/xalaqanove/edit?html,js,console,output>
+
+-----------------------------------------------------------------------------
+
+> DAY 3 _2019/06/26  
