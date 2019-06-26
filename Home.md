@@ -87,7 +87,8 @@ Tip> sca =>Scaffold 선택하면 자동으로 vue 기본 태그 생성
 `npm run build`
 
 * webpack
-웹팩은 프로젝트의 구조를 분석하고 자바스크립트 모듈을 비롯한 관련 리소스들을 찾은 다음 이를 브라우저에서 이용할 수 있는 번들로 묶고 패킹하는 모듈 번들러(Module bundler)다.
+웹팩은 프로젝트의 구조를 분석하고 자바스크립트 모듈을 비롯한 관련 리소스들을 찾은 다음 이를 브라우저에서 이용할 수 있는 번들로 묶고 패킹하는 모듈 번들러(Module bundler)다.  
+<https://jusungpark.tistory.com/52>
 
 * Modal Component  
 <https://vuejs.org/v2/examples/modal.html>
