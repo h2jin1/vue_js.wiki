@@ -82,3 +82,47 @@ Tip> sca =>Scaffold 선택하면 자동으로 vue 기본 태그 생성
 -----------------------------------------------------------------------------
 
 > DAY 3 _2019/06/26  
+
+* 배포판 만들기  
+`npm run build`
+
+* webpack
+웹팩은 프로젝트의 구조를 분석하고 자바스크립트 모듈을 비롯한 관련 리소스들을 찾은 다음 이를 브라우저에서 이용할 수 있는 번들로 묶고 패킹하는 모듈 번들러(Module bundler)다.
+
+* Modal Component  
+<https://vuejs.org/v2/examples/modal.html>
+
+* 이벤트 효과 : Enter/Leave & List Transitions  
+<https://vuejs.org/v2/guide/transitions.html#List-Entering-Leaving-Transitions>
+
+## ECMAScript
+[위키피디아-ECMAScript] <https://ko.wikipedia.org/wiki/ECMA%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8>
+
+1. const : 상수
+1. let : 변수 var와 같음. scop가 있음.
+`const value = 30;`  
+`value = 40;`  
+Uncaught TypeError: Assignment to constant variable.
+`var b = 30;`  
+`var b = 40;`  
+`let a = 20;`  
+`let a = 20;`  
+Uncaught SyntaxError: Identifier 'a' has already been declared
+
+1. Hoisting  
+const로 지정한 값 변경 불가능 하지만, 객체나 배열의 내부는 변경할 수 있다.  
+`const obj = {};`  
+`obj.value = 40`  
+`console.log(obj);`  
+`const arr = [];`  
+`arr.push(20);`  
+`console.log(arr);`  
+
+1. let keyword : 변수의 scope  
+var 는 함수 바깥에서도 쓸 수 있다.
+`var sum = 0;`  
+`for(var i = 1; i <= 5; i++) {`  
+`sum = sum + i;`  
+`}`  
+`console.log(sum); //15`  
+`console.log(i); //6`  
