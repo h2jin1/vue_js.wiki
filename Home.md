@@ -1,10 +1,9 @@
-## Vue.js 프로그래밍 실무  
-2019 / 06 /24 ~ 2019 / 06 /28
+# Vue.js 프로그래밍 실무  
 
-### DAY 1
+> DAY 1
 [자료] <https://blog.naver.com/vega2k>
 
-* Angular, React, Vue 차이점
+## Angular, React, Vue 차이점
 1. Angular : TypeScript
 	(.ts 확장자) -> 컴파일 필요. tsc 컴파일러
 	Angular CLI 로 기본 프로젝트 세팅, 컴포넌트 추가 등의 작업을 해줌.
@@ -19,7 +18,7 @@
 	Angular와 React의 내용 둘 다 합쳐져서 쉽게 접근 할 수 있음.
 
 
-* Key Word	
+## Key Word	
 1. Vue directive
 1. Vue componen 
 1. Vue app
@@ -33,7 +32,7 @@
 기존 jquery 에서 DOM에 직접 접근하는 방식을 권장하지 않음.
 
 
-* Direction
+## Direction
 1. v-text
 1. v-html : 동적 태그
 1. v-show : boolen 타입
@@ -48,20 +47,18 @@
 하위 컴포넌트에서 발생한 이벤트를 상위 상태 변수에 알려줘야 함.
 
 
-* 프로젝트 생성
+## 프로젝트 생성
 `$ npm install -g vue-cli`  
 `$ vue init webpack my-project`  
 `$ cd my-project`  
 `$ npm install`  
 `$ npm run dev`  
 
++ <http://vuejs-templates.github.io/webpack/>
 
-
-+ http://vuejs-templates.github.io/webpack/
-
-+ [js bin(1day)](https://jsbin.com/lugovumoce/edit?html,js,output)
++ [js bin(1day)]<https://jsbin.com/lugovumoce/edit?html,js,output>
 
 -----------------------------------------------------------------------------
 
-### DAY 2
+> DAY 2
 
