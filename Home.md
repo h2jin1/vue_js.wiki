@@ -17,7 +17,7 @@ _2019 / 06 /24 ~ 2019 / 06 /28_
 	Vue CLI 가 있음.
 	Angular와 React의 내용 둘 다 합쳐져서 쉽게 접근 할 수 있음.
 
-* Key Word	
+*** Key Word**	
 - Vue directive
 - Vue component
 - Vue app
@@ -25,27 +25,36 @@ _2019 / 06 /24 ~ 2019 / 06 /28_
 - Axios : 서버 사이드와 연결 ->node.js
 - Vue Router
 
-*virtual dom
+*** virtual dom**
 상태관리 : vuex(vue), redux(react)
 
 - 기존 jquery 에서 DOM에 직접 접근하는 방식을 권장하지 않음.
 
-* Direction
-○ v-text
-○ v-html : 동적 태그
-○ v-show : boolen 타입
-○ v-if
-○ v-for
-○ v-bind : 생략 가능 -> 콜론만 써도 됨.
-○ v-model
-○ v-on : @로 대체 가능.
+*** Direction**
+* v-text
+* v-html : 동적 태그
+* v-show : boolen 타입
+* v-if
+* v-for
+* v-bind : 생략 가능 -> 콜론만 써도 됨.
+* v-model
+* v-on : @로 대체 가능.
 
 - props 를 통해 상위 컴포넌트의 값을 하위 컴포넌트로 전달. 하위 컴포넌트에서는 변수명을 카멜 케이스로 변경해서 씀.
 주로 상위 컴포넌트에 상태 변수를 씀.
 하위 컴포넌트에서 발생한 이벤트를 상위 상태 변수에 알려줘야 함.
 
+** 프로젝트 생성 **
+`$ npm install -g vue-cli
+$ vue init webpack my-project
+$ cd my-project
+$ npm install
+$ npm run dev`
++ http://vuejs-templates.github.io/webpack/
+
 + [js bin(1day)](https://jsbin.com/lugovumoce/edit?html,js,output)
 
 -----------------------------------------------------------------------------
+
 ### DAY 2
 
