@@ -112,15 +112,15 @@ React의 redux 에 비하면 훨씬 쉽다.
 1. Action : 상태 변수에 대한 변경 요청  
 1. Dispatcher : 변경 요청 전달  
 
-* Vuex 개념
-State : 컴포넌트 간에 공유하는 데이터
-View : 화면 template
-Action : 데이터를 변경하는 method
+* Vuex 개념  
+State : 컴포넌트 간에 공유하는 데이터  
+View : 화면 template  
+Action : 데이터를 변경하는 method  
 
-* Vuex 구조
+* Vuex 구조  
 컴포넌트 → Actions → Mutations → State(상태)
 Mutation - 동기
 Action - 비동기
 
 * Vuex 설치  
-npm install --save vuex
+`npm install --save vuex`
