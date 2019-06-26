@@ -96,33 +96,31 @@ Tip> sca =>Scaffold 선택하면 자동으로 vue 기본 태그 생성
 <https://vuejs.org/v2/guide/transitions.html#List-Entering-Leaving-Transitions>
 
 ## ECMAScript
-[위키피디아-ECMAScript] <https://ko.wikipedia.org/wiki/ECMA%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8>
+[위키피디아-ECMAScript] <https://ko.wikipedia.org/wiki/ECMA%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8>  
 
-1. const : 상수
-1. let : 변수 var와 같음. scop가 있음.
-`const value = 30;`  
-`value = 40;`  
-Uncaught TypeError: Assignment to constant variable.
-`var b = 30;`  
-`var b = 40;`  
-`let a = 20;`  
-`let a = 20;`  
-Uncaught SyntaxError: Identifier 'a' has already been declared
+[깃헙예제] <https://github.com/vega2k>  
 
-1. Hoisting  
-const로 지정한 값 변경 불가능 하지만, 객체나 배열의 내부는 변경할 수 있다.  
-`const obj = {};`  
-`obj.value = 40`  
-`console.log(obj);`  
-`const arr = [];`  
-`arr.push(20);`  
-`console.log(arr);`  
+★ ES6 문법 정리 
 
-1. let keyword : 변수의 scope  
-var 는 함수 바깥에서도 쓸 수 있다.
-`var sum = 0;`  
-`for(var i = 1; i <= 5; i++) {`  
-`sum = sum + i;`  
-`}`  
-`console.log(sum); //15`  
-`console.log(i); //6`  
+## Vuex - 상태 관리 라이브러리  
+React의 redux 에 비하면 훨씬 쉽다.  
+
+* Flux : 단방향 데이터 흐름  
+→ 단방향 데이터 흐름은 데이터 변화를 예측하기 쉽게 만든다.  
+
+1. Store : 상태 변수를 통합 관리하는 저장소  
+1. Action : 상태 변수에 대한 변경 요청  
+1. Dispatcher : 변경 요청 전달  
+
+* Vuex 개념
+State : 컴포넌트 간에 공유하는 데이터
+View : 화면 template
+Action : 데이터를 변경하는 method
+
+* Vuex 구조
+컴포넌트 → Actions → Mutations → State(상태)
+Mutation - 동기
+Action - 비동기
+
+* Vuex 설치  
+npm install --save vuex
