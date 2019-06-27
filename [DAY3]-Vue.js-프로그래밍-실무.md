@@ -25,7 +25,7 @@ cf. React native(React), IONIC(Angular )
 
 ## Axios  
 Axios는 현재 가장 성공적인 HTTP 클라이언트 라이브러리 중 하나입니다.   
-**Promise based**
+**- Promise based**
 <https://developer.mozilla.org/ko/docs/Web/JavaScript/Reference/Global_Objects/Promise>  
 
 * vue-axios  
@@ -36,7 +36,7 @@ Axios는 현재 가장 성공적인 HTTP 클라이언트 라이브러리 중 하
 `npm i`
 `node server.js`  
 
-**cors**
+**- cors**  
 두 대의 서버 사이의 통신  
 CORS는 한 도메인 또는 오리진에서 웹 페이지가 다른 도메인을 가진 리소스에 액세스할 수 있도록 허용하는 보안 메커니즘이다(도메인 간 요청). 
 
