@@ -1,4 +1,4 @@
-> [자료] <https://blog.naver.com/vega2k>
+> [자료] <https://blog.naver.com/vega2k>  
 > [vue.js 한국 사용자 모임] <http://vuejs.kr/snippets>
 
 ## Angular, React, Vue 차이점
