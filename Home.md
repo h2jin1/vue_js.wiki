@@ -1,6 +1,5 @@
 # Vue.js 프로그래밍  
 
-> DAY 1  _2019/06/24  
 [자료] <https://blog.naver.com/vega2k>
 
 ## Angular, React, Vue 차이점
@@ -58,9 +57,9 @@
 
 + [js bin(1day)]<https://jsbin.com/lugovumoce/edit?html,js,output>
 
+
 -----------------------------------------------------------------------------
 
-> DAY 2 _2019/06/25  
 
 * v-on
 하위 컴포넌트에서 이벤트가 발생하면 상위 컴포넌트의 상태 변수가 리스닝 하고 있다가 상태 변수를 변경함.
@@ -79,9 +78,9 @@ Tip> sca =>Scaffold 선택하면 자동으로 vue 기본 태그 생성
 
 + [js bin(2day)]<https://jsbin.com/xalaqanove/edit?html,js,console,output>
 
+
 -----------------------------------------------------------------------------
 
-> DAY 3 _2019/06/26  
 
 * 배포판 만들기  
 `npm run build`
@@ -125,3 +124,7 @@ Action - 비동기
 
 * Vuex 설치  
 `npm install --save vuex`
+
+
+-----------------------------------------------------------------------------
+
