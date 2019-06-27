@@ -25,7 +25,7 @@ cf. React native(React), IONIC(Angular )
 
 ## Axios  
 Axios는 현재 가장 성공적인 HTTP 클라이언트 라이브러리 중 하나입니다.   
-**Promise based **
+**Promise based**
 <https://developer.mozilla.org/ko/docs/Web/JavaScript/Reference/Global_Objects/Promise>  
 
 * vue-axios  
@@ -34,7 +34,7 @@ Axios는 현재 가장 성공적인 HTTP 클라이언트 라이브러리 중 하
 * Express  
 서버로 노드를 띄움  
 `npm i`
-`node server.js`
+`node server.js`  
 
 **cors**
 두 대의 서버 사이의 통신  
