@@ -1,7 +1,7 @@
 ## Helper
 
 ### mapState
-> computed 속성 vs watch 속성
+**computed 속성 vs watch 속성**
 * computed : computed 속성 대신 메소드와 같은 함수를 정의할 수도 있습니다.   
 차이점은 computed 속성은 종속 대상을 따라 저장(캐싱)된다는 것 입니다. computed 속성은 해당 속성이 종속된 대상이 변경될 때만 함수를 실행합니다.    
 
