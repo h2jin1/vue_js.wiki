@@ -13,11 +13,30 @@
 
 ### map Actions
 
-* Vuetify  
+## Vuetify  
 UI 컴포넌트  
 <https://vuetifyjs.com/ko/>
 cf. Angular Material
-* Vue native  
+
+## Vue native  
 하이브리드 웹앱을 만들어주는 프레임 워크. 안드로이드용, ios용으로 다 알아서 만들어 준다.  
 <https://vue-native.io/>
 cf. React native(React), IONIC(Angular )
+
+## Axios  
+Axios는 현재 가장 성공적인 HTTP 클라이언트 라이브러리 중 하나입니다.   
+**Promise based **
+<https://developer.mozilla.org/ko/docs/Web/JavaScript/Reference/Global_Objects/Promise>  
+
+* vue-axios  
+`npm install --save axios vue-axios`
+
+* Express  
+서버로 노드를 띄움  
+`npm i`
+`node server.js`
+
+**cors**
+두 대의 서버 사이의 통신  
+CORS는 한 도메인 또는 오리진에서 웹 페이지가 다른 도메인을 가진 리소스에 액세스할 수 있도록 허용하는 보안 메커니즘이다(도메인 간 요청). 
+
