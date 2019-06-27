@@ -1,6 +1,4 @@
-# Vue.js 프로그래밍  
-
-[자료] <https://blog.naver.com/vega2k>
+> [자료] <https://blog.naver.com/vega2k>
 
 ## Angular, React, Vue 차이점
 1. Angular : TypeScript
