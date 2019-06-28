@@ -14,3 +14,12 @@ App의 규모가 커져서 1개의 store로는 관리하기 힘들 때 modules �
 `cd vue-router-app`  
 `npm install --save vue-router`  
 `vue add router`  
+
+
+### 라우터 링크 스타일  
+* router-link-active: 경로 앞부붂만 일치해서 추가되는 클래스  
+* router-link-exact-active: 모든 경로가 일치해야만 추가되는 클래스    
+
+### 데이터 가져오기
+서버로 부터 데이터를 가져오는 기능 즉, Data Fetching 이라고 부르는데 각 화면별로 라우팅이 일어나는 시점에 데이터를 불러와야 한다. 
+
