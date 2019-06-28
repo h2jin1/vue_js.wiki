@@ -16,3 +16,6 @@
 6. vuex examples  
 <https://github.com/vuejs/vuex/tree/dev/examples>
 
+7. Vuejs filter  
+<https://scotch.io/tutorials/how-to-create-filters-in-vuejs-with-examples>
+
